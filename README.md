@@ -1,42 +1,40 @@
 # 👋 Hi, I'm Alan Hernández
 
-**Senior Android Developer.** 10+ years shipping Android apps for banking, telecom and consumer products.
+**Senior Android Developer.** 10+ years shipping Android apps for banking, telecom and consumer products.<br>
 📍 Based in Mexico City 🇲🇽 (UTC−6), working remotely, open to relocating.
 
-I build modern Android with Kotlin and Jetpack Compose, and I use AI agents deliberately:
-documented rules, recorded decisions and a CI gate. I never use them as a shortcut around engineering judgment.
+Now I build with **AI agents inside a harness I designed**: rules and checks they can't skip.
 
 ## 🚀 Projects
 
-🎮 **[GameStack](https://github.com/voltek/GameStack)** · *in progress*
-A game backlog and discovery app built on the IGDB API, developed entirely with AI agents (mainly Claude Code).
-The agent works inside a harness I designed and maintain: a `CLAUDE.md` with tiered rules, Skills for each recurring
-task, ADRs that name what enforces them, a drift log, and a CI gate with branch protection.
-Anything that needs judgment, like UX or scope, stops for my approval. The agent proposes, I decide.
+🎮 **[GameStack](https://github.com/voltek/GameStack)** · *in progress*<br>
+A game library app in Kotlin and Compose, built with Claude Code agents inside a harness I designed: rules, Skills,
+ADRs and a CI gate. The agents write the code; I review every change.
 
-📝 **[ModernNotes](https://github.com/voltek/ModernNotes)** · *completed*
-An offline-first notes app with Clean Architecture, Room, DataStore and Hilt.
-I wrote every line by hand. AI was used only to review the code, never to write it.
+🌐 **[Portfolio](https://github.com/voltek/portfolio-site)** · *in progress*<br>
+My portfolio in plain HTML, CSS and JS, no framework, built from one data file. Made with Claude Code in a lighter
+harness: I decide and approve every text, and CI checks the data and every link.
 
-Two projects, two opposite ways of working with AI, both public and open to inspection.
+📝 **[ModernNotes](https://github.com/voltek/ModernNotes)** · *completed*<br>
+An offline-first notes app with Clean Architecture, Room and Hilt. Written by hand: AI only guided and audited.
 
 ## 🔭 What I build with
 
 - **Android:** Kotlin · Jetpack Compose · Coroutines · Flow · Clean Architecture · MVVM / MVI
+- **AI-assisted development:** Claude Code · harness engineering · AI review loops · spec-driven development
 - **Jetpack:** Room · Hilt · DataStore · Navigation Compose
-- **Testing:** JUnit4 · MockK · Turbine · MockWebServer · Robolectric
-- **Delivery:** Git · GitHub Actions · Bitrise
-- **Legacy I still read fluently:** Java · MVP · RxJava
+- **Testing:** JUnit · MockK · Turbine · MockWebServer · Robolectric
+- **Delivery:** Git · GitHub Actions
+- **Legacy I still read fluently:** Java · XML Views · MVP · RxJava · Dagger 2
 
 ## 💼 Where I've worked
 
-- **Globant:** banking apps for OpenBank (Spain) and CitiBanamex (Mexico)
-- **América Móvil:** Claro Drive
-- **IRONBIT Digital Experiences:** client apps, including an early Kotlin redesign
-- **Estrategia Tecnológica:** a parking-meter system built from scratch
+- **Globant** (≈ 6.5 years): Openbank's deposits flow (Spain) and Citibanamex's CoDi payments (Mexico)
+- **IRONBIT** (≈ 3.5 years): Claro Drive for América Móvil, and apps for a digital agency's clients
+- **Estrategia Tecnológica** (≈ 1.5 years): my first Android role, with an offline ticketing pilot from scratch
 
 ## 📫 Reach me
 
 - LinkedIn: https://www.linkedin.com/in/alan-hernandez-voltek/
-- Email: involting@gmail.com
+- Email: hello@alanhernandez.dev
 <!-- Add the portfolio link once the custom domain is live. -->
