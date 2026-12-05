@@ -35,6 +35,6 @@ An offline-first notes app with Clean Architecture, Room and Hilt. Written by ha
 
 ## 📫 Reach me
 
-- LinkedIn: https://www.linkedin.com/in/alan-hernandez-voltek/
-- Email: hello@alanhernandez.dev
-<!-- Add the portfolio link once the custom domain is live. -->
+- **LinkedIn:** https://www.linkedin.com/in/alan-hernandez-voltek/
+- **Email:** hello@alanhernandez.dev
+- **Portfolio:** [alanhernandez.dev](https://alanhernandez.dev/)
